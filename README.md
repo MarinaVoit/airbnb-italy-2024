@@ -12,7 +12,6 @@
 |---|---|
 | Ноутбук з аналізом (Python, Google Colab) | [notebook/Airbnb_Italy_2024_analysis.ipynb](notebook/Airbnb_Italy_2024_analysis.ipynb) |
 | Дашборд Power BI (PDF, 5 сторінок) | [dashboard/Airbnb_Italy_2024_dashboard.pdf](dashboard/Airbnb_Italy_2024_dashboard.pdf) |
-| Файл Power BI (.pbix) | [dashboard/Airbnb_Italy_2024.pbix](dashboard/Airbnb_Italy_2024.pbix.pbix) |
 | Відео з поясненням результатів | [Loom](https://www.loom.com/share/94607efcbe074c39bd81bfa799537192) |
 
 ## Дані
